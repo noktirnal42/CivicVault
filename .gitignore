@@ -2,3 +2,18 @@
 Thumbs.db
 *.log
 
+
+# ---- backup defaults v2 (catch-all generated build output) ----
+DerivedData*/
+*DerivedData*/
+.build*/
+build-*/
+SourcePackages/
+*.pcm
+*.dia
+*.swiftdeps
+*.swiftconstvalues
+*.swiftmodule
+*.hmap
+*.dSYM/
+*.xcresult/
