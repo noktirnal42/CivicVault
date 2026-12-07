@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Security | CivicVault Camera</title>
+    <meta name="description" content="Security practices and responsible disclosure for CivicVault Camera.">
+    <link rel="icon" href="assets/civicvault-icon.png">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="CivicVault Camera home">
+        <img src="assets/civicvault-icon.png" alt="" width="36" height="36">
+        <span>CivicVault Camera</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="security.html" aria-current="page">Security</a>
+      </nav>
+    </header>
+
+    <main class="page legal">
+      <section class="page-hero">
+        <p class="eyebrow">Security</p>
+        <h1>Security at CivicVault</h1>
+        <p class="lead">A concise overview of the app’s security model and reporting path.</p>
+      </section>
+
+      <section class="legal-copy">
+        <h2>Current safeguards</h2>
+        <ul class="check-list">
+          <li>Completed vault segments are sealed before storage.</li>
+          <li>Authentication protects stop, playback, export, and delete flows.</li>
+          <li>Private CloudKit backup is user-controlled and separate from public storage.</li>
+          <li>Evidence packages include metadata and checksums for independent review.</li>
+        </ul>
+
+        <h2>Responsible disclosure</h2>
+        <p>Email suspected security issues to <a href="mailto:noktirnal420@gmail.com?subject=CivicVault%20security%20report">noktirnal420@gmail.com</a>. Include a concise description, affected version, reproduction steps, and any relevant logs. Do not include real people’s recordings or sensitive personal data when a redacted reproduction is possible.</p>
+
+        <h2>Scope</h2>
+        <p>This page describes product intent and current implementation direction. Real-device camera, interruption, iCloud, and App Store production behavior still require device and account-side validation.</p>
+      </section>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 CivicVault Camera</span>
+      <a href="index.html">Home</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </footer>
+  </body>
+</html>
